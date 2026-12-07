@@ -33,9 +33,9 @@
 # which resolves both tags, confirms the kernels match and rewrites the lines.
 # .github/workflows/bump-base.yml does that weekly and opens a PR.
 #
-# kernel: 7.3.4-200.fc44.x86_64   nvidia: 620.73.04   resolved: 2026-11-23
-ARG FEDORA_BOOTC=quay.io/fedora/fedora-bootc@sha256:fb4c6080cacdd463079f862ec3523f6b16d90f6344b4bb6052fef35eede43aa9
-ARG UBLUE_NVIDIA=ghcr.io/ublue-os/akmods-nvidia-open@sha256:b243c085eab75e5c074ab8c9211ce59dc748bc06035c4fda3663aadc0206afb7
+# kernel: 7.3.7-200.fc44.x86_64   nvidia: 620.85.02   resolved: 2026-12-07
+ARG FEDORA_BOOTC=quay.io/fedora/fedora-bootc@sha256:889c186a70ef44881d950936a5096c353a3700f909579d436a796deeadbc8ef2
+ARG UBLUE_NVIDIA=ghcr.io/ublue-os/akmods-nvidia-open@sha256:fa20980a0b39cd1a51385c190b2b9282f3f67f519b8b1400f0a50dc4bd8256bd
 
 # Prebuilt, signed NVIDIA kernel module + matching driver RPMs. Only mounted
 # into the NVIDIA step further down; nothing from this stage is copied wholesale.
